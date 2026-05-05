@@ -1,0 +1,170 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* -----Encabezado----- */
+.encabezado {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background-color: rgb(203, 247, 232);
+}
+.encabezado img {
+  width: auto;
+  max-width: 600px;
+  margin-top: 20px;
+}
+.encabezado h1{
+  font-size: 10vh;
+}
+/* --------Cards-container--------- */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  padding: 20px;
+}
+/* -----Card-------- */
+.card-1 {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+/* ------Efecto card------------ */
+.card-1:hover {
+  transform: translateY(-5px);
+}
+/* ------Imágenes---------- */
+.card-1 img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+.card-1 h2 {
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+.card-1 p {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 15px;
+}
+.card-1 button {
+  padding: 10px 20px;
+  border: none;
+  background: #007BFF;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.card-1 button:hover {
+  background: #0056b3;
+}
+.info-box {
+  max-width: 1600px;
+  margin: 40px auto;
+  margin-top: 70px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.info-box h2 {
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+.info-box p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 25px;
+  margin-top: 20px;
+}
+.lista-hb {
+  display: grid;
+  grid-template-columns: auto;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  color: #555;
+  line-height: 1.6;
+  font-size: 22px;
+  text-align: left;
+  padding: 2px;
+}
+.info-box h3{
+  margin-bottom: 10px;
+  margin-top: 25px;
+  font-size: 35px;
+}
+.conclusion-box {
+  max-width: 1600px;
+  margin: 20px auto 50px;
+  margin-top: 70px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+
+  /* -----------Detalle visual de cierre----------- */
+  border-bottom: 5px solid #007BFF;
+}
+.conclusion-box h2 {
+  margin-bottom: 40px;
+  font-size: 40px;
+}
+.conclusion-box p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 25px;
+}
+.equipo-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 15px;
+}
+.miembro-card {
+    background-color: #f5f5f5;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.miembro-card h3 {
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+.miembro-card ul {
+    list-style: none;
+    padding: 0;
+}
+.miembro-card li {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+@media (max-width: 1024px) {
+    .equipo-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .equipo-container {
+        grid-template-columns: 1fr;
+    }
+}
+.titulo-3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 45px;
+    margin-top: 80px;
+}
